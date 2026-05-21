@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background-color: #fafafa;
+  color: #18181b;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Prevent iOS zoom on input focus */
+input[type='email'] {
+  font-size: 16px;
+}
+
+/* Print blocked across the whole app — deterrent only */
+@media print {
+  body {
+    display: none !important;
+  }
+}
+
+/* Smooth iOS scroll on the viewer */
+.viewer-scroll {
+  -webkit-overflow-scrolling: touch;
+}
